@@ -14,9 +14,16 @@
     "json",
     "html",
     "js",
-    "generator"
+    "generator",
+    "esmodule",
+    "dynamic-menu"
   ],
-  "author": "Your Name",
+  "author": "CasuallyDreamin",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CasuallyDreamin/odin-dropdown.git"
+  },
+  "homepage": "https://github.com/CasuallyDreamin/odin-dropdown",
   "dependencies": {}
 }
