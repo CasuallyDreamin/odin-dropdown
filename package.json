@@ -1,0 +1,22 @@
+{
+  "name": "json-dropdown-tools",
+  "version": "1.0.0",
+  "description": "A tool to generate dropdown menus from JSON as HTML or JS modules",
+  "type": "module",
+  "main": "menu-tools.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "dropdown",
+    "menu",
+    "json",
+    "html",
+    "js",
+    "generator"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {}
+}

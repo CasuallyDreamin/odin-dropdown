@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JSON Dropdown Test</title>
+  <!-- Link the generated CSS from dist/ -->
+  <link rel="stylesheet" href="./dist/menu.css">
+</head>
+<body>
+
+<h2>Dropdown Menu Test</h2>
+<div id="menu-container"></div>
+
+<script type="module">
+  // Import the generated JS module from dist/
+  import { renderMenu } from './dist/menu.js';
+
+  const container = document.getElementById('menu-container');
+
+  // Render the menu dynamically
+  renderMenu(container, (action) => {
+    alert(`Action triggered: ${action}`);
+  });
+
+  // Toggle nested menus
+  container.addEventListener('click', (e) => {
+    const li = e.target.closest('li');
+    if (!li) return;
+
+    const nestedUl = li.querySelector('ul');
+    if (nestedUl) {
+      li.classList.toggle('open');
+      e.stopPropagation();
+    }
+  });
+</script>
+
+</body>
+</html>
